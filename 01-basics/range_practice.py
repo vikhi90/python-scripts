@@ -1,0 +1,9 @@
+# range(stop) starts at 0; range(start, stop) stops BEFORE stop
+for i in range(5):
+    print(i)          # 0 1 2 3 4
+
+for i in range(1, 4):
+    print(i)          # 1 2 3
+
+for i in range(0, 10, 2):
+    print(i)          # 0 2 4 6 8
